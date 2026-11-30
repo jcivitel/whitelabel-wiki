@@ -7,7 +7,7 @@ Markdown==3.11.3
 markdown2==2.5.5
 mypy-extensions==1.2.0
 mysqlclient==2.3.2
-packaging==26.3
+packaging==26.4
 pathspec==1.1.1
 platformdirs==4.14.8
 Pygments==2.21.0
